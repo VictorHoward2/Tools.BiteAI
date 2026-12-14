@@ -1,25 +1,21 @@
 # Checklist mở bán BiteAI
 
-Khách hàng là cá nhân và nhóm nhỏ mua trên điện thoại. Với gói theo kỳ, giá bán cuối cùng phải dưới 300.000đ/người/tháng. Khách thấy cả tổng tiền phải trả trước. Gói credit cần ghi lượng sử dụng, hạn dùng và giới hạn chi tiêu.
+Khách hàng là cá nhân và nhóm nhỏ mua trên điện thoại. Bản đầu lấy toàn bộ gói bán của Shop Xoài Non, kể cả gói hết hàng, với giá BiteAI bằng 110% giá shop. Khách thấy tổng tiền phải trả, kỳ hạn hoặc hạn mức và cách nhận gói.
 
 ## 1. Chọn hàng
 
-Giá vốn và kho dưới đây do API nhà cung cấp trả về ngày 14/12/2026. Các số liệu dùng để sàng lọc, cần đọc lại trước khi chốt giá. Danh sách gồm các ứng viên đại diện cho những cách giao hàng khác nhau.
-
-- [ ] **ElevenReader Ultra 12 tháng** — Store AI Online, mã `ba8f7f7b`, 50.000đ, kho 29. Giao mã đọc văn bản thành giọng nói. Ứng viên cho luồng thử đầu tiên. Cậu xác nhận quyền phân phối, hạn kích hoạt 7 ngày và mâu thuẫn giữa bảo hành 24 giờ ở tên gói với 1 tháng sau kích hoạt trong mô tả.
-- [ ] **Gemini Plus 12 tháng** — Store AI Online, mã `7ab42828`, 58.000đ, kho 84. Giao link kích hoạt. Cậu xác nhận điều kiện áp dụng cho khách Việt Nam, yêu cầu phương thức thanh toán và chi phí khi gia hạn.
-- [ ] **Notion Business 3 tháng** — Store AI Online, mã `04a27ec5`, 30.000đ, kho 7. Giao mã, shop ghi 300 credit/tháng. Cậu xác nhận quyền áp dụng cho workspace đang dùng, số thành viên hưởng quyền lợi và cách tính phí sau ưu đãi.
-- [ ] **Canva Pro 1 tháng** — Shop Xoài Non, mã `local_71`, 9.900đ, kho 14. Shop ghi bảo hành 30 ngày. Cậu xác nhận hình thức cấp quyền, quyền bán lại và quyền truy cập thiết kế của khách khi hết hạn.
-- [ ] **Credit API cho nhóm nhỏ** — HEX hoặc IndieRouter. Mình tính giá vốn từ số token đầu vào và đầu ra theo từng model. Cậu xác nhận điều kiện reseller và ngân sách trả trước. Hai bên chốt một gói credit có mức chi rõ ràng sau khi có giá nhập thực tế.
-
-Mình cập nhật giá, kho và điều kiện của từng mã. Cậu lấy xác nhận thương mại từ nhà cung cấp. Hai bên chốt một sản phẩm chạy thử, giá bán và phương án đổi hoặc hoàn khi giao lỗi.
+- [x] Chọn toàn bộ 22 gói bán trong danh mục Shop Xoài Non cho bản mẫu. Mục `test api` dùng để kiểm thử tích hợp và được ẩn khỏi cửa hàng.
+- [x] Tính giá từng gói bằng giá nguồn nhân 1,10, làm tròn tới đồng. Giá và kho trong bản mẫu là ảnh chụp tại lúc đọc danh mục.
+- [x] Chốt cách xử lý bảo hành. Khách gửi cho BiteAI, BiteAI chuyển nội dung để Shop Xoài Non xử lý, rồi phản hồi lại cho khách.
 
 ## 2. Duyệt trải nghiệm mua trên điện thoại
 
-- [ ] **Mình** dựng bản mẫu trang chủ, tìm kiếm, chi tiết gói, giỏ, thanh toán và Đơn mua với nhận diện riêng của BiteAI.
-- [ ] **Mình** hiển thị tổng tiền, thời hạn, cách nhận và bảo hành trước nút Mua ngay.
+- [x] **Mình** dựng bản mẫu trang chủ, tìm kiếm, chi tiết gói, giỏ, thanh toán và Đơn mua với nhận diện riêng của BiteAI.
+- [x] **Mình** hiển thị tổng tiền, thời hạn, cách nhận và bảo hành trước nút Mua ngay.
 - [ ] **Cậu** thử mua một gói bằng một điện thoại, sau đó thử giỏ có hai món.
 - [ ] **Cả hai** duyệt bản mẫu khi khách tìm được gói, hiểu số tiền phải trả và tìm lại được nơi nhận hàng.
+
+Chạy `node preview.mjs` rồi mở `http://127.0.0.1:4173`. Các nút thanh toán, giao hàng và hỗ trợ dùng dữ liệu mô phỏng. Giỏ, đơn và yêu cầu hỗ trợ được lưu trong trình duyệt đang dùng.
 
 ## 3. Chuẩn bị tài khoản và dữ liệu
 
